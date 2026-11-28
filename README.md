@@ -1,5 +1,5 @@
 # About Me:
-Hi 👋, I'm Suhas P R<br>A passionate Software Engineer & Final-year Computer Science student from India 🇮🇳<br>suhasprs331<br><br>🌱 I’m currently building AI-driven applications, Full-Stack projects, and OCR/ML systems<br><br>👨‍💻 I’m currently working on Agrounify – an advanced agriculture platform that tracks crops from seed to harvest, provides AI crop advisory, manages efficient selling for better prices, and integrates new innovative features for farmers<br><br>💻 All of my projects are available on GitHub<br><br>💬 Ask me about AI/ML, Full-Stack Development, Python, Java, C++, and Software Engineering<br><br>📫 Reach out to me at suhasprs331@gmail.com
+Hi 👋, I'm Suhas P R<br>A passionate Software Engineer & Computer Science graduate from India 🇮🇳<br>suhasprs331<br><br>🌱 I’m currently building AI-driven applications and Full-Stack projects<br><br>👨‍💻 I’m currently working on Agrounify – an advanced agriculture platform that tracks crops from seed to harvest, provides AI crop advisory, manages efficient selling for better prices, and integrates new innovative features for farmers<br><br>💻 All of my projects are available on GitHub<br><br>💬 Ask me about AI/ML, Full-Stack Development, Python, Java, C++, and Software Engineering<br><br>📫 Reach out to me at suhasprs331@gmail.com
 
 
 ## 🌐 Socials:
