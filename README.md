@@ -3,7 +3,7 @@ Hi 👋, I'm Suhas P R, a Computer Science graduate from India 🇮🇳<br><br>�
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/suhas-p-r-6906b0310) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@suhaspr6585) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:suhasprs331@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-wheat-seven-82.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/suhas-p-r-6906b0310) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=youtube&logoColor=white)](https://youtube.com/@suhaspr6585) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:suhasprs331@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://my-portfolio-wheat-seven-82.vercel.app/)
 
 
 # 💻 Tech Stack:
@@ -13,6 +13,6 @@ Hi 👋, I'm Suhas P R, a Computer Science graduate from India 🇮🇳<br><br>�
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Suhaspr31&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-![Profile Views](https://komarev.com/ghpvc/?username=Suhaspr31&label=Profile%20Views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=Suhaspr31&label=Profile%20Views&color=0e75b6&style=flat&base=11333&abbreviated=true)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
