@@ -1,18 +1,50 @@
-# 💫 About Me:
-Hi 👋, I'm Suhas P R, a Computer Science graduate from India 🇮🇳<br><br>💻 Aspiring Java Full Stack Developer passionate about building scalable applications and solving real-world problems.<br><br>🌱 Currently building CloudDeploy, a cloud deployment platform to automate application builds, Docker containerization, and AWS deployments.<br><br>🤖 Exploring Generative AI, LLMs, RAG, and AI-powered application development.<br><br>🚀 I enjoy turning ideas into practical projects and continuously learning new technologies.
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30" width="30" alt="developer"> I'm Suhas P R</h1>
 
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel art of a developer asleep at a desk, by Kirokaze" width="100%">
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/suhas-p-r-6906b0310) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=youtube&logoColor=white)](https://youtube.com/@suhaspr6585) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:suhasprs331@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://my-portfolio-wheat-seven-82.vercel.app/)
+<img src="assets/header-about.svg" alt="About Me" width="100%">
 
+<img src="assets/terminal.svg" alt="Suhas P R, full-stack developer. Web apps with React, Next.js and Node.js. Programming in Python and Java. Docker, Kubernetes and cloud tooling." width="100%">
 
-# 💻 Tech Stack:
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=Suhaspr31&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Suhaspr31&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<img src="assets/header-stats.svg" alt="GitHub Stats" width="100%">
 
----
-![Profile Views](https://komarev.com/ghpvc/?username=Suhaspr31&label=Profile%20Views&color=0e75b6&style=flat&base=11333&abbreviated=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=suhaspr31&hide_border=true&background=0F1A18&ring=C9443A&fire=E0A84A&currStreakNum=BFE8CF&sideNums=BFE8CF&currStreakLabel=E0A84A&sideLabels=7FBFAE&dates=5E8F86&stroke=2F6F6A" alt="GitHub streak">
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=suhaspr31&theme=github-dark&mode=dark" alt="GitHub statistics">
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suhaspr31&bg_color=0f1a18&color=bfe8cf&line=2f8f86&point=e0a84a&area=true&area_color=1557d6&hide_border=true" alt="GitHub contribution activity graph" width="100%">
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="assets/header-tools.svg" alt="Tech Stack" width="100%">
+
+<div align="center">
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Python, Java"> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express"> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&theme=dark" alt="MySQL, PostgreSQL, MongoDB, Redis, SQLite"> |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins&theme=dark" alt="Docker, Kubernetes, AWS, Google Cloud, Azure, Jenkins"> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,vscode&theme=dark" alt="Git, VS Code"> |
+
+</div>
+
+<img src="assets/header-connect.svg" alt="Connect" width="100%">
+
+<p align="center">
+  <a href="https://github.com/suhaspr31"><img src="https://img.shields.io/badge/GitHub-suhaspr31-16292B?style=for-the-badge&logo=github&logoColor=BFE8CF" alt="GitHub: suhaspr31"></a>
+  <!-- Add your details, then remove the comment markers around these two links.
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-1557D6?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Write%20to%20me-C9443A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  -->
+</p>
+
+<img src="assets/footer.svg" alt="Thanks for visiting" width="100%">
+
+<p align="center"><sub>Banner art by Kirokaze · Based on a <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">GitSkins template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a></sub></p>
